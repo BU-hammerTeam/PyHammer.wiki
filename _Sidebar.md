@@ -11,6 +11,7 @@
  - [[Eyecheck GUI|Running PyHammer#eyecheck gui]]
 - [[FAQ|FAQ]]
 - [[Acknowledgements|Acknowledgements]]
+- [[License|License]]
 
 **Science!**
 
