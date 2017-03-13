@@ -1,3 +1,5 @@
+**[[Home|Home]]**
+
 **PyHammer**
 
 - [[Requirements|Requirements to run PyHammer]]
