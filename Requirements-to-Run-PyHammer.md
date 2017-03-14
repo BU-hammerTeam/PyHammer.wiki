@@ -1,8 +1,8 @@
-##Python
+## Python
 
 PyHammer is written in and should be run with **Python 3**. It *will not* work in Python 2.
 
-###Python Module Dependencies
+### Python Module Dependencies
 
 PyHammer relies on several core Python modules as well as third party modules. It is suggested that Python be installed with [Anaconda][conda], which comes packaged with all required modules. The table below lists all third party modules as well as suggested minimum versions. Modules can be upgraded through the commands `pip install --upgrade <module_name>` or else `conda update <module_name>` if Anaconda is installed.
 
@@ -13,9 +13,10 @@ PyHammer relies on several core Python modules as well as third party modules. I
 |Matplotlib| 1.5             |`import matplotlib; matplotlib.__version__`|
 |TkInter   | 8               |`import tkinter; tkinter.TkVersion`        |
 |AstroPy   | 1.2.1           |`import astropy; astropy.__version__`      |
+
 <sup>1</sup>Commands are run in Python environment
 
-##Inputs
+## Inputs
 
 To run the program, you need an input file to specify which spectrum will be classified. The input file can be created either beforehand as a text or csv file and choosing that file (by clicking `Browse` in the GUI), or else created in the program itself (by clicking `Create` in the GUI). The input file format should be to list the filenames of the spectra you want to classify in the first column and the spectrum data types in the second column. The spectrum filenames can have the full path specified or a common path for all spectra files can be specified during execution.
 
