@@ -1,4 +1,4 @@
-##Starting PyHammer
+## Starting PyHammer
 
 On the command line, navigate to the PyHammer folder and run with the command `python pyhammer.py`. In the ipython environment, the command `run pyhammer.py` can be used. This code should not be imported!
 
@@ -29,7 +29,7 @@ Along with the run command, various flags and command line options can be provid
     -s, --sncut         The S/N necessary before a spectra will be classified.
                         A signal to noise of ~3-5 per pixel is recommended.
 
-###Test Case
+### Test Case
 
 In the [test_case](../blob/master/test_case) directory is an example input file and a set of 10 corresponding spectra. Run this test case from the command line with the following command.
 
@@ -41,7 +41,7 @@ From the ipython environment use the following command.
 
 You can use this test case to ensure you can properly run PyHammer.
 
-##PyHammer Settings GUI
+## PyHammer Settings GUI
 
 Shown below is the first GUI the user encounters when running PyHammer in GUI mode. If you're unsure about what information to enter or how to enter it, there are small help buttons to the right of each section describing exactly what is meant to be included in each section.
 
@@ -56,7 +56,7 @@ The general settings that need to be provided to run PyHammer are the following.
 - **Skip to Eyecheck** - Eyecheck is the process of comparing the spectra to templates yourself, "by eye". The user has the option to forgo using the auto-classification portion of PyHammer if it has already been run (and an output file already exists) and instead can jump right to the eyecheck.
 - **S/N Cutoff** - If the user will be using the auto-classify part, an additional option is to specify the signal to noise cutoff. Any spectra with a calculated signal to noise below this threshold will be considered a "reject" spectra and will not be classified. Use this to remove bad spectra from your processing pipeline.
 
-##Eyecheck GUI
+## Eyecheck GUI
 
 Once auto-classification is complete, the Eyecheck GUI is displayed to the user. This GUI will have two windows as shown below.
 
@@ -66,7 +66,7 @@ The first window (bottom) is a plot showing the current user's spectrum (red) an
 
 The control window has numerous other features such as the ability to jump to any spectra in your list, remove the stitching spike at ~5580 Angstroms in SDSS spectra, smooth noisy spectra (this convolves the spectra with a 100 Angstrom boxcar filter), lock the smooth spectra state between spectra, or remove the template RMS errors from the plot.
 
-####Eyecheck GUI Keyboard Controls.
+#### Eyecheck GUI Keyboard Controls
 
 |Key                         |Action                                               |
 |:--------------------------:|:----------------------------------------------------|
