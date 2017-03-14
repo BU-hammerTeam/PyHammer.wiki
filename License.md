@@ -1,8 +1,4 @@
-The following license applies to this program.
-
----
-
-MIT License
+**MIT License**
 
 Copyright (c) 2017 Aurora Kesseli
 
