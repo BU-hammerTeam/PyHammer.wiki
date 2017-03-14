@@ -16,3 +16,5 @@
 **Science!**
 
 - [[Publications|Publications]]
+- [[Determining Radial Velocity|Determining Radial Velocity]]
+- [[Determining the Spectral Type and Metallicity|Determining the Spectral Type and Metallicity]]
