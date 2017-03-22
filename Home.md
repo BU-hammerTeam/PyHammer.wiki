@@ -14,6 +14,11 @@ PyHammer was modeled after [The Hammer: An IDL Spectral Typing Suite][thehammer]
 
 Start by going to our [releases](../releases) section and downloading the latest release. From there, see our [[requirements|Requirements to run PyHammer]] section or use the sidebar on the right to navigate to the pertinent section.
 
+**Is there a related paper?**
+
+See our [[publication|Publications]] section for information on published papers concerning PyHammer.
+
+[arXiv_version]: https://arxiv.org/abs/1702.06957
 [thehammer]: http://myweb.facstaff.wwu.edu/~coveyk/thehammer.html
 [covey+07]: http://adsabs.harvard.edu/abs/2007AJ....134.2398C
 [hammerGitHub]: https://github.com/jradavenport/TheHammer
