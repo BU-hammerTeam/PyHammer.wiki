@@ -18,7 +18,7 @@ PyHammer relies on several core Python modules as well as third party modules. I
 
 ## Inputs
 
-To run the program, you need an input file to specify which spectrum will be classified. The input file can be created either beforehand as a text or csv file and choosing that file (by clicking `Browse` in the GUI), or else created in the program itself (by clicking `Create` in the GUI). The input file format should be to list the filenames of the spectra you want to classify in the first column and the spectrum data types in the second column. The spectrum filenames can have the full path specified or a common path for all spectra files can be specified during execution.
+To run the program, you need an input file to specify which spectrum will be classified. The input file can be created either beforehand as a text or csv file and choosing that file (by clicking `Browse` in the GUI), or else created in the program itself (by clicking `Create` in the GUI). Primarily, the input file format should be to list the filenames of the spectra you want to classify. PyHammer accepts many different types of file formats and will automatically attempt to figure out which format your file matches. However, if you want to speed things up, you can specify the spectrum file type after the filename. You can separate the filename and the file type with either a space or a comma. The spectrum filenames can have the full path specified or a common path for all spectra files can be specified during execution.
 
 The [example input file](../blob/master/test_case/exampleInputFile.txt) in the [test_case](../blob/master/test_case) directory is defined below for reference.
 
