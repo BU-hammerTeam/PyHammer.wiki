@@ -40,5 +40,6 @@ All the spectra need to be in Angstroms, and must cover part (but not necessaril
  - `txt` – Files must have at least two columns containing wavelength (in Angstroms) in the first column and flux in the second column. An optional third column can be provided containing the error. If this is not provided, it will be calculated.
  - `csv` – Files should have the same format as the `txt` files with columns separated by commas rather than spaces, first having wavelength, then flux, and an optional error in the third column.
 
+[[Continue to Running PyHammer >>|Running PyHammer]]
 
 [conda]: https://www.continuum.io/downloads
