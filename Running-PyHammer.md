@@ -58,13 +58,13 @@ The general settings that need to be provided to run PyHammer are the following.
 
 ## Eyecheck GUI
 
-Once auto-classification is complete, the Eyecheck GUI is displayed to the user. This GUI will have two windows as shown below.
+Once auto-classification is complete, the Eyecheck GUI is displayed to the user, as shown below.
 
-![Eyecheck GUI](https://i.stack.imgur.com/CIqVL.png)
+![Eyecheck GUI](https://i.stack.imgur.com/CnS0w.png)
 
-The first window (bottom) is a plot showing the current user's spectrum (red) and the auto-matched spectrum (black). The second window (top) is the control window which allows for changing the conditions on the plot. Use this control window to change the template to a different stellar classification or metallicity, or to cycle through your spectra. When moving from one spectra to another, the currently selected template will be used as the user's "matched" template for that spectra. If no spectra matches the user can choose to either mark it as "Bad" or else indicate that the spectra is a different type of star/object (e.g., it is a galaxy, white dwarf, carbon star, etc.).
+The main component of this window is a plot showing the current user's spectrum (red) and the auto-matched spectrum (black). To the left are the controls which allow for changing the conditions on the plot. Use these controls to change the template to a different stellar classification or metallicity, or to cycle through your spectra. When moving from one spectra to another, the currently selected template will be used as the user's "matched" template for that spectra. If no spectra matches the user can choose to either mark it as "Bad" or else indicate that the spectra is a different type of star/object (e.g., it is a galaxy, white dwarf, carbon star, etc.). One important feature displayed on the right is the *Template Match Metric*. This is a metric of how well the current template spectra matches the displayed user spectrum. Effectively, it calculates the Euclidean norm between the two spectra. A lower value indicates a better match. Use this as a guide when matching spectra, but don't trust it to be perfect.
 
-The control window has numerous other features such as the ability to jump to any spectra in your list, remove the stitching spike at ~5580 Angstroms in SDSS spectra, smooth noisy spectra (this convolves the spectra with a 100 Angstrom boxcar filter), lock the smooth spectra state between spectra, or remove the template RMS errors from the plot.
+The GUI has numerous other features such as the ability to jump to any spectra in your list, remove the stitching spike at ~5580 Angstroms in SDSS spectra, smooth noisy spectra (this convolves the spectra with a 100 Angstrom boxcar filter), lock the smooth spectra state between spectra, or remove the template RMS errors from the plot.
 
 #### Eyecheck GUI Keyboard Controls
 
@@ -82,4 +82,5 @@ The control window has numerous other features such as the ability to jump to an
 |<kbd>ctrl</kbd>-<kbd>S</kbd>|Smooth/Unsmooth the spectrum                         |
 |<kbd>ctrl</kbd>-<kbd>L</kbd>|Lock the smooth state between spectra                |
 |<kbd>ctrl</kbd>-<kbd>R</kbd>|Toggle removing the stiching spike in SDSS spectra   |
+|<kbd>ctrl</kbd>-<kbd>Q</kbd>|Quit PyHammer                                        |
 |<kbd>ctrl</kbd>-<kbd>P</kbd>|                                                     |
