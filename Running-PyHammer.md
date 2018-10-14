@@ -28,16 +28,19 @@ Along with the run command, various flags and command line options can be provid
                         pyhammer folder.
     -s, --sncut         The S/N necessary before a spectra will be classified.
                         A signal to noise of ~3-5 per pixel is recommended.
+    -l, --lineFile      Flag indicating if the spectral line output file
+                        should be produced. Can only be produced if the user
+                        does NOT skip to the eyecheck.
 
 ### Test Case
 
 In the [test_case](../blob/master/test_case) directory is an example input file and a set of 10 corresponding spectra. Run this test case from the command line with the following command.
 
-    python pyhammer.py -f -i test_case/exampleInputFile.txt
+    python pyhammer.py -f -l -i test_case/exampleInputFile.txt
 
 From the ipython environment use the following command.
 
-    run pyhammer.py -f -i test_case/exampleInputFile.txt
+    run pyhammer.py -f -l -i test_case/exampleInputFile.txt
 
 You can use this test case to ensure you can properly run PyHammer.
 
@@ -45,7 +48,7 @@ You can use this test case to ensure you can properly run PyHammer.
 
 Shown below is the first GUI the user encounters when running PyHammer in GUI mode. If you're unsure about what information to enter or how to enter it, there are small help buttons to the right of each section describing exactly what is meant to be included in each section.
 
-![PyHammer Settings GUI](https://i.stack.imgur.com/zY77S.png)
+![PyHammer Settings GUI](https://i.stack.imgur.com/8L2uq.png)
 
 The general settings that need to be provided to run PyHammer are the following.
 
@@ -55,6 +58,7 @@ The general settings that need to be provided to run PyHammer are the following.
 - **Spectra Path** - The Yes/No radio option allows for indicating whether or not the input file contains the full path to the spectra files (rather than just the filenames). If it does not, the user has the option of specifying a path here to prepend to the all the files in the input file.
 - **Skip to Eyecheck** - Eyecheck is the process of comparing the spectra to templates yourself, "by eye". The user has the option to forgo using the auto-classification portion of PyHammer if it has already been run (and an output file already exists) and instead can jump right to the eyecheck.
 - **S/N Cutoff** - If the user will be using the auto-classify part, an additional option is to specify the signal to noise cutoff. Any spectra with a calculated signal to noise below this threshold will be considered a "reject" spectra and will not be classified. Use this to remove bad spectra from your processing pipeline.
+- **Spectral Lines** - The Yes/No radio option allows for the user to chooses to have the measured spectral lines be output to a `.csv` file for further processing, if they run the classification algorithm.
 
 ## Eyecheck GUI
 
