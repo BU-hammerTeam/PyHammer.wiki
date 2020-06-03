@@ -1,4 +1,4 @@
-This project and accompanying work is described in Appendix A in [Kesseli et al. (2017)][Kesseli_apjs]. This paper is also published at [arXiv:1702.06957][arXiv_version]. 
+This project and accompanying work is described in Appendix A in [Kesseli et al. (2017)][Kesseli_apjs]. This paper is also published at [arXiv:1702.06957][Kesseli_arXiv_version]. 
 
 The v2.0.0 of PyHammer uses new dC, DA WD templates, and SB2 templates. These are described in [Roulston, Green, and Kesseli (2020)][Roulston_arXiv_version]. 
 
