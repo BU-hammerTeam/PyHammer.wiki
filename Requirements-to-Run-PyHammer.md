@@ -13,6 +13,7 @@ PyHammer relies on several core Python modules as well as third party modules. I
 |Matplotlib| 1.5             |`import matplotlib; matplotlib.__version__`|
 |TkInter   | 8               |`import tkinter; tkinter.TkVersion`        |
 |AstroPy   | 1.2.1           |`import astropy; astropy.__version__`      |
+|tqdm      | 4.46.0          |`import tqdm; tqdm._version.version_info`  |
 
 <sup>1</sup>Commands are run in Python environment
 
