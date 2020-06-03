@@ -1,3 +1,3 @@
 This project was developed by a select group of graduate students at the Department of Astronomy at Boston University. The project was lead by Aurora Kesseli with development help and advice provided by Andrew West, Mark Veyette, Brandon Harrison, and Dan Feldman. Contributions were further provided by Dylan Morgan, Chris Theissen, and Connor Robinson.
 
-![Boston University Logo](https://www.bu.edu/brand/files/2012/10/BU-Master-Logo.gif "Boston University")
+The v2.0.0 of PyHammer added additional templates of dC and DA WD stars, as well as the new ability to type double-lined spectroscopic binaries. This work was led by Benjamin Roulston (BU/SAO), Paul Green (SAO), and Aurora Kesseli (BU).
